@@ -274,6 +274,12 @@ ul {
     transition: var(--transition);
     white-space: nowrap;
     flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-right: 50px;
 }
 
 .navbar-brand:hover {
@@ -289,7 +295,7 @@ ul {
     margin: 0;
     padding: 0;
     flex: 1;
-    justify-content: center;
+    justify-content: flex-end;
 }
 
 .navbar-menu li {
@@ -1499,10 +1505,11 @@ ul {
 .navbar-logo {
     font-size: 32px;
     line-height: 1;
+    margin-bottom: 5px;
 }
 
 .navbar-text {
-    font-size: 24px;
+    font-size: 18px;
     font-weight: 700;
     color: var(--primary-color);
     text-transform: uppercase;

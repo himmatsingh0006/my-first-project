@@ -58,7 +58,7 @@ if ($db) {
     <!-- Premium Loading Animation -->
     <div id="loader">
         <div class="loader-content">
-            <div class="loader-logo">👑 The Bagh <br> Villash</div>
+            <div class="loader-logo">👑 The Bagh  Villash</div>
             <div class="loader-spinner"></div>
         </div>
     </div>
