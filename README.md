@@ -120,6 +120,25 @@ foodie-restaurant/
    - Frontend: `http://localhost:8000`
    - Admin Panel: `http://localhost:8000/admin/login.php`
 
+## Running with Docker
+
+Build and start the PHP/Apache application image:
+
+```bash
+docker build -t the-bagh-villash .
+docker run --rm -p 8080:80 \
+  -e DB_HOST=host.docker.internal \
+  -e DB_USER=root \
+  -e DB_PASS=your-database-password \
+  -e DB_NAME=foodie_restaurant \
+  the-bagh-villash
+```
+
+The database must be running separately and reachable from the container. Set
+`DB_HOST`, `DB_USER`, `DB_PASS`, and `DB_NAME` to match your MySQL server; when
+using Docker Compose, `DB_HOST` can be the MySQL service name. The app is then
+available at `http://localhost:8080`.
+
 ## Default Credentials
 
 ### Admin Account
